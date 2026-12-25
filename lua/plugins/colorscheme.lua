@@ -1,13 +1,14 @@
 return {
-  {
-    "duxlabs-dev/base46",
-    lazy = true,
-    opts = {},
-  },
-  {
-    "LazyVim/LazyVim",
-    opts = {
-      colorscheme = "dms",
-    },
-  },
+	{
+		"duxlabs-dev/base46",
+		lazy = false,
+		priority = 1000,
+		opts = {},
+	},
+	{
+		"LazyVim/LazyVim",
+		opts = {
+			colorscheme = require("config.theme"),
+		},
+	},
 }
