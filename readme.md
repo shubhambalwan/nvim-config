@@ -2,7 +2,7 @@
 
 **Neovim rice built on LazyVim and DMS Matugen.**
 
-<img src="preview/dashboard.png" />
+<img src="preview/dashboard.png" width="800" />
 
 ## Installation
 
