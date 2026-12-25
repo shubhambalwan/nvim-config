@@ -38,3 +38,12 @@ update_dashboard_color()
 vim.api.nvim_create_autocmd("Signal", {
 	callback = update_dashboard_color,
 })
+
+vim.api.nvim_create_autocmd("User", {
+	pattern = "VeryLazy",
+	callback = function()
+		vim.schedule(function()
+			vim.cmd.colorscheme(require("config.theme"))
+		end)
+	end,
+})
