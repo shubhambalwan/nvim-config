@@ -2,6 +2,8 @@
 
 **Neovim rice built on LazyVim and DMS Matugen.**
 
+<img src="preview/dashboard.png" />
+
 ## Installation
 
 ```bash
