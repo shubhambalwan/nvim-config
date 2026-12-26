@@ -1,11 +1,20 @@
-local theme_file = vim.fn.stdpath("config") .. "/theme.txt"
+local themes = {
+	dms = true,
+	moss = true,
+	dusk = true,
+	slate = true,
+	paperless = true,
+	obsidian = true,
+	cinder = true,
+	ember = true,
+}
 
-local file = io.open(theme_file, "r")
-if not file then
-	return "ember"
+local path = vim.fn.stdpath("config") .. "/theme.txt"
+local lines = vim.fn.readfile(path)
+local theme = vim.trim(lines[1] or "")
+
+if themes[theme] then
+	return theme
 end
 
-local theme = file:read("*l")
-file:close()
-
-return theme ~= "" and theme or "ember"
+return "ember"
