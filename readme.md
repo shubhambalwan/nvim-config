@@ -18,7 +18,7 @@ Replace `ascii/header.txt` with your own ASCII art. It will automatically appear
 
 ## Themes
 
-![Theme Palettes](preview/colorscheme.svg)
+![Theme Palettes](preview/colorscheme.png)
 
 Available colorschemes: `dms`, `moss`, `dusk`, `slate`, `paperless`, `obsidian`, `cinder`, `ember`.
 
